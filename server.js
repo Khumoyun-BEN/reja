@@ -18,18 +18,16 @@ app.set("view engine", "ejs");  // folderni hamda view engine ejs ekanini korsat
 
 //4 routerlarga moljallangan kodlar yoziladi
 
-app.get("/hello", (req, res) => {
-    res.end(`<h1 style="color: red; text-align: center; background: lightblue; padding: 30px;">
-            Hello dunyo BEN tomonidan yaratildi</h1>`);
-} );
- 
-app.get("/gift", (req, res) => {
-    res.end(`<h1 style="color: red; text-align: 
-        center; background: 
-        lightblue; padding: 30px;">
-            Siz sovg'alar sahifasidasiz </h1>`);
-} );
+app.post("/create-item", (req, res) => {
+    console.log(req.body);    // request qayerdan kelayotganini korsatadi (body hozirda)
+    res.json({test: "Test success"}); 
 
+});
+
+app.get("/", (req, res) => {
+    res.render("harid");
+});
+/* 
 app.get("/tgroup", (req, res) => {
     res.end(`
         <h1 style="color: blue; 
@@ -42,6 +40,7 @@ app.get("/tgroup", (req, res) => {
         </h1>
     `);
 });
+ */
 
 const server = hhtp.createServer(app);  //express qigan appni http serverga ulab beradi
 
