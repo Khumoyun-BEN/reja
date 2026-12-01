@@ -1,4 +1,3 @@
-
 {
   "name": "BEN",
   "profession": "Business IT",
@@ -6,14 +5,31 @@
   "residence": "South Korea",
   "address": "Seoul, South Korea",
   "nationality": "Uzbekistan",
-
+  "freelance": "Available",
   "languages": [
     "Uzbek",
     "English",
     "Russian",
     "Korean"
   ],
-
+  "languages_level": [
+    {
+      "name": "Uzbek",
+      "level": 100
+    },
+    {
+      "name": "English",
+      "level": 80
+    },
+    {
+      "name": "Russian",
+      "level": 70
+    },
+    {
+      "name": "Korean",
+      "level": 50
+    }
+  ],
   "education": [
     {
       "degree": "Bachelor's Degree",
@@ -31,7 +47,6 @@
       "institution": "Kookmin University, South Korea"
     }
   ],
-
   "skills": [
     "HTML",
     "CSS",
@@ -47,7 +62,28 @@
     "Cyber Security",
     "Microsoft Azure"
   ],
-
+  "skills_level": [
+    {
+      "name": "HTML",
+      "level": 90
+    },
+    {
+      "name": "CSS",
+      "level": 85
+    },
+    {
+      "name": "JavaScript",
+      "level": 75
+    },
+    {
+      "name": "Node.js",
+      "level": 70
+    },
+    {
+      "name": "Python",
+      "level": 70
+    }
+  ],
   "extra_skills": [
     "Network Administration",
     "IT Infrastructure Management",
@@ -62,12 +98,10 @@
     "Technical Education",
     "Problem-Based Learning"
   ],
-
   "work_place": [
     "Younine Academy",
     "Kookmin University"
   ],
-
   "work_experience": [
     {
       "position": "IT Department Founder & Manager",
@@ -85,7 +119,6 @@
       "description": "Approximately three years of experience in network administration and electronics engineering."
     }
   ],
-
   "service_desc": [
     "Web Development and Backend Programming",
     "IT Education and Programming Training",
@@ -93,11 +126,42 @@
     "AI Integration and Automation",
     "Technical Research and Data Analysis"
   ],
-
+  "services": [
+    {
+      "title": "Web Development",
+      "desc": "Node.js, Express.js",
+      "icon": "web"
+    },
+    {
+      "title": "IT Education",
+      "desc": "Programming, Computer Literacy",
+      "icon": "education"
+    },
+    {
+      "title": "Network Administration",
+      "desc": "IT Infrastructure",
+      "icon": "network"
+    },
+    {
+      "title": "AI Integration",
+      "desc": "Automation, LLMs",
+      "icon": "ai"
+    },
+    {
+      "title": "Data Analysis",
+      "desc": "SPSS, SmartPLS",
+      "icon": "data"
+    },
+    {
+      "title": "Cyber Security",
+      "desc": "Network Security",
+      "icon": "security"
+    }
+  ],
   "about_me": "I am an IT specialist, educator and PhD researcher in Business Information Technology at Kookmin University, South Korea. My academic background includes Telecommunications and Cyber Security. I have professional experience in network administration, electronics engineering and IT education. Currently, I am expanding my expertise in JavaScript, Node.js, backend development, artificial intelligence and data-driven research. I am particularly interested in connecting technology, business and education to develop practical solutions to real-world problems.",
-
+  "hero_title": "IT Specialist & PhD Researcher",
+  "hero_text": "IT specialist, educator and PhD researcher at Kookmin University. I connect technology, business and education to build practical solutions.",
   "city": "Seoul",
-
   "research_interests": [
     "Artificial Intelligence",
     "Business Information Technology",
@@ -108,7 +172,6 @@
     "Educational Technology",
     "Data-Driven Decision Making"
   ],
-
   "projects": [
     {
       "title": "Smart Water Structure Safety System",
@@ -126,21 +189,17 @@
       "description": "Developing a web application using JavaScript, Node.js and Express.js."
     }
   ],
-
   "certifications": [],
-
   "famous_words": [
     "Technology is most powerful when it connects knowledge with real-world solutions.",
     "Learning never stops. Every new skill opens another door.",
     "The future belongs to those who understand both technology and people."
   ],
-
   "famous_name": [
     "Steve Jobs",
     "Alan Turing",
     "Elon Musk"
   ],
-
   "social_media": {
     "github": "",
     "linkedin": "",

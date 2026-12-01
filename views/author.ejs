@@ -4,19 +4,19 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/main.css">  
+    <link rel="stylesheet" href="/main.css">
     <link
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
       rel="stylesheet"
     />
-    <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
     <title>Portfolio</title>
   </head>
 
   <body>
-    <div class="frame">  
+    <div class="frame">
       <div class="main_frame">
-       
+
+        <!-- ===== CHAP PANEL ===== -->
         <div class="left_frame">
          <div class="left_1">
             <div class="left_1-1">
@@ -24,25 +24,133 @@
                     width="150px"
                     height="142px"
                     alt=""
-                    
+
                 />
             </div>
             <div class="left_1-2"><%=user.name%></div>
             <div class="left_1-3"><%=user.profession%></div>
-            <div class="left-icons"></div>
+            <div class="left-icons">
+                <img src="/assets/icon/github.png" alt="github" />
+                <img src="/assets/icon/linkedin.png" alt="linkedin" />
+                <img src="/assets/icon/telegram.png" alt="telegram" />
+                <img src="/assets/icon/website.png" alt="website" />
+            </div>
          </div>
          <div class="marginer"></div>
-         <div class="left_2"></div>
+         <div class="left_2">
+            <div class="left_2-row">
+                <span class="left_2-label">Age:</span>
+                <span class="left_2-value"><%=user.age%></span>
+            </div>
+            <div class="left_2-row">
+                <span class="left_2-label">Residence:</span>
+                <span class="left_2-value"><%=user.residence%></span>
+            </div>
+            <div class="left_2-row">
+                <span class="left_2-label">Freelance:</span>
+                <span class="left_2-value green"><%=user.freelance%></span>
+            </div>
+            <div class="left_2-row">
+                <span class="left_2-label">Address:</span>
+                <span class="left_2-value"><%=user.address%></span>
+            </div>
+         </div>
             <div class="marginer"></div>
-            <div class="left_3"></div>
+            <div class="left_3">
+                <div class="left_title">Languages</div>
+                <% user.languages_level.forEach(function(item) { %>
+                <div class="bar_row">
+                    <div class="bar_text">
+                        <span><%=item.name%></span>
+                        <span><%=item.level%>%</span>
+                    </div>
+                    <div class="bar_line">
+                        <div class="bar_fill" style="width: <%=item.level%>%;"></div>
+                    </div>
+                </div>
+                <% }) %>
+            </div>
             <div class="marginer"></div>
-            <div class="left_4"></div>
+            <div class="left_4">
+                <div class="left_title">Skills</div>
+                <% user.skills_level.forEach(function(item) { %>
+                <div class="bar_row">
+                    <div class="bar_text">
+                        <span><%=item.name%></span>
+                        <span><%=item.level%>%</span>
+                    </div>
+                    <div class="bar_line">
+                        <div class="bar_fill" style="width: <%=item.level%>%;"></div>
+                    </div>
+                </div>
+                <% }) %>
+            </div>
             <div class="marginer"></div>
-            <div class="left_5"></div>
-            <div class="marginer"></div>
+            <div class="left_5">
+                <div class="left_title">Extra Skills</div>
+                <% user.extra_skills.slice(0, 4).forEach(function(item) { %>
+                <div class="left_5-row">
+                    <img src="/assets/icon/check.png" alt="" />
+                    <span><%=item%></span>
+                </div>
+                <% }) %>
+            </div>
         </div>
-        <div class="midd_frame"></div>
-        <div class="right_frame"></div>
+
+        <!-- ===== O'RTA QISM ===== -->
+        <div class="midd_frame">
+            <div class="midd_1">
+                <img class="shape" src="/assets/box_images/circle_yellow.png" style="left: 40px; top: 30px;" alt="" />
+                <img class="shape" src="/assets/box_images/circle_green.png" style="left: 470px; top: 50px;" alt="" />
+                <img class="shape" src="/assets/box_images/square_blue.png" style="left: 330px; top: 300px;" alt="" />
+                <img class="shape" src="/assets/box_images/circle_yellow.png" style="left: 500px; top: 340px;" alt="" />
+                <img class="shape" src="/assets/box_images/circle_green.png" style="left: 85px; top: 375px;" alt="" />
+                <img class="shape" src="/assets/box_images/square_yellow.png" style="left: 900px; top: 60px;" alt="" />
+                <img class="shape" src="/assets/box_images/triangle_red.png" style="left: 920px; top: 380px;" alt="" />
+
+                <div class="midd_1-1">
+                    <div class="midd_1-title"><%=user.hero_title%></div>
+                    <div class="midd_1-text"><%=user.hero_text%></div>
+                    <div class="midd_1-btn">
+                        HIRE ME
+                        <img src="/assets/btn_icon/arrow.png" alt="" />
+                    </div>
+                </div>
+                <div class="midd_1-2">
+                    <img src="/images/hero.png" width="330" height="420" alt="" />
+                </div>
+            </div>
+
+            <div class="midd_2">
+                <div class="midd_2-title">My Services</div>
+                <div class="midd_2-text">I help people and organisations with web development, IT education, networks, AI and research.</div>
+            </div>
+
+            <div class="midd_3">
+                <% user.services.forEach(function(item) { %>
+                <div class="midd_3-box">
+                    <img src="/assets/icon/<%=item.icon%>.png" alt="" />
+                    <div class="midd_3-title"><%=item.title%></div>
+                    <div class="midd_3-text"><%=item.desc%></div>
+                </div>
+                <% }) %>
+            </div>
+        </div>
+
+        <!-- ===== O'NG PANEL ===== -->
+        <div class="right_frame">
+            <div class="right_1">
+                <img src="/assets/menu_icon/moon.png" alt="moon" />
+            </div>
+            <div class="right_2">
+                <img src="/assets/menu_icon/home.png" alt="home" title="Home" />
+                <img src="/assets/menu_icon/portfolio.png" alt="portfolio" title="Portfolio" />
+                <img src="/assets/menu_icon/education.png" alt="education" title="Education" />
+                <img src="/assets/menu_icon/experience.png" alt="experience" title="Experience" />
+                <img src="/assets/menu_icon/blog.png" alt="blog" title="Blog" />
+                <img src="/assets/menu_icon/contact.png" alt="contact" title="Contact" />
+            </div>
+        </div>
 
       </div>
     </div>

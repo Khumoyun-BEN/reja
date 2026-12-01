@@ -16,7 +16,7 @@
   flex-direction: row;
   align-items: center;
   margin-top: 2px;
-  background: #f7f6b9;
+  background: #f0f0f6;
 }
 
 .main_frame .left_frame {
@@ -60,7 +60,6 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: aqua;
 }
 .main_frame .left_1 .left_1-1 {
   display: flex;
@@ -87,7 +86,6 @@
   width: 221px;
   height: 126px;
   margin-left: 44px;
-  background-color: aqua;
 }
 
 .main_frame .left_frame .left_1-2 {
@@ -139,25 +137,297 @@
   position: relative;
   width: 220px;
   height: 153px;
-  margin-top: 25px;
   margin-left: 45px;
-  background-color: aqua;
 }
 
 .main_frame .left_frame .left_4 {
   position: relative;
   width: 220px;
   height: 252px;
-  margin-top: 25px;
   margin-left: 45px;
-  background-color: aqua;
 }
 
 .main_frame .left_frame .left_5 {
   position: relative;
   width: 186px;
   height: 148px;
-  margin-top: 25px;
   margin-left: 45px;
-  background-color: aqua;
+}
+
+.main_frame .left_1 .left_1-1 img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.main_frame .left_frame .left-icons {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  margin-top: 15px;
+}
+
+.main_frame .left_frame .left-icons img {
+  width: 24px;
+  height: 24px;
+  margin-left: 6px;
+  margin-right: 6px;
+}
+
+/* left_2 — Age, Residence, Freelance, Address */
+
+.main_frame .left_frame .left_2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.main_frame .left_frame .left_2-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-family: sans-serif;
+  font-size: 15px;
+}
+
+.main_frame .left_frame .left_2-label {
+  padding: 3px 5px;
+  background-color: #ffb400;
+  color: #2b2b2b;
+}
+
+.main_frame .left_frame .left_2-value {
+  color: #2b2b2b;
+}
+
+.main_frame .left_frame .green {
+  color: #7eb942;
+}
+
+/* left_3, left_4, left_5 — sarlavha */
+
+.main_frame .left_frame .left_title {
+  margin-bottom: 12px;
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #2b2b2b;
+}
+
+/* left_3, left_4 — foizli chiziqlar */
+
+.main_frame .left_frame .bar_row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 9px;
+}
+
+.main_frame .left_frame .bar_text {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-family: sans-serif;
+  font-size: 14px;
+  color: #767676;
+}
+
+.main_frame .left_frame .bar_line {
+  position: relative;
+  width: 100%;
+  height: 5px;
+  border: 1px solid #ffb400;
+  border-radius: 5px;
+}
+
+.main_frame .left_frame .bar_fill {
+  height: 100%;
+  background-color: #ffb400;
+  border-radius: 5px;
+}
+
+/* left_5 — Extra Skills */
+
+.main_frame .left_frame .left_5-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 10px;
+  font-family: sans-serif;
+  font-size: 14px;
+  color: #767676;
+}
+
+.main_frame .left_frame .left_5-row img {
+  width: 15px;
+  height: 15px;
+  margin-right: 12px;
+}
+
+/* ===== O'RTA QISM ===== */
+
+.main_frame .midd_frame .midd_1 {
+  position: relative;
+  width: 970px;
+  height: 420px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  background-color: white;
+}
+
+.main_frame .midd_frame .shape {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+}
+
+.main_frame .midd_frame .midd_1-1 {
+  position: relative;
+  width: 520px;
+  height: 420px;
+  margin-left: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.main_frame .midd_frame .midd_1-title {
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 48px;
+  line-height: 58px;
+  color: #2b2b2b;
+}
+
+.main_frame .midd_frame .midd_1-text {
+  margin-top: 25px;
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 26px;
+  color: #767676;
+}
+
+.main_frame .midd_frame .midd_1-btn {
+  width: 150px;
+  height: 46px;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  font-size: 15px;
+  color: #2b2b2b;
+  background-color: #ffb400;
+}
+
+.main_frame .midd_frame .midd_1-btn img {
+  width: 13px;
+  height: 13px;
+  margin-left: 10px;
+}
+
+.main_frame .midd_frame .midd_1-2 {
+  position: relative;
+  margin-right: 60px;
+}
+
+.main_frame .midd_frame .midd_1-2 img {
+  display: block;
+}
+
+.main_frame .midd_frame .midd_2 {
+  position: relative;
+  width: 970px;
+  margin-top: 70px;
+  margin-bottom: 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main_frame .midd_frame .midd_2-title {
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 32px;
+  color: #2b2b2b;
+}
+
+.main_frame .midd_frame .midd_2-text {
+  width: 520px;
+  margin-top: 20px;
+  text-align: center;
+  font-family: sans-serif;
+  font-size: 15px;
+  line-height: 24px;
+  color: #767676;
+}
+
+.main_frame .midd_frame .midd_3 {
+  position: relative;
+  width: 970px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.main_frame .midd_frame .midd_3-box {
+  position: relative;
+  width: 310px;
+  height: 210px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+.main_frame .midd_frame .midd_3-box img {
+  width: 70px;
+  height: 70px;
+}
+
+.main_frame .midd_frame .midd_3-title {
+  margin-top: 20px;
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #2b2b2b;
+}
+
+.main_frame .midd_frame .midd_3-text {
+  margin-top: 12px;
+  font-family: sans-serif;
+  font-size: 15px;
+  color: #767676;
+}
+
+/* ===== O'NG PANEL ===== */
+
+.main_frame .right_frame .right_1 {
+  position: relative;
+  margin-top: 50px;
+}
+
+.main_frame .right_frame .right_1 img {
+  width: 26px;
+  height: 26px;
+}
+
+.main_frame .right_frame .right_2 {
+  position: relative;
+  margin-top: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main_frame .right_frame .right_2 img {
+  width: 20px;
+  height: 20px;
+  margin-bottom: 50px;
 }
