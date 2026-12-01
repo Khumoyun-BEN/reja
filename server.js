@@ -3,6 +3,16 @@ console.log("serverni boshlash");
 const express = require("express");
 const app = express();
 const hhtp = require("http");
+const fs = require("fs");
+
+let user;
+  fs.readFile("database/user.json", "utf-8", (err, data) => {
+    if (err) {
+        console.log("error: ", err);
+    } else {
+        user = JSON.parse(data);
+    } 
+  }); 
 
 //1-bosqichda expressga kirib kelayotgan malumotlarga kodlar yoziladi
 
@@ -27,20 +37,10 @@ app.post("/create-item", (req, res) => {
 app.get("/", (req, res) => {
     res.render("harid");
 });
-/* 
-app.get("/tgroup", (req, res) => {
-    res.end(`
-        <h1 style="color: blue; 
-        text-align: center; 
-        background: lightblue; 
-        padding: 30px;">
-            Telegramimga otish uchun bosing!
-            <br>
-            <a href="https://t.me/mirzo_aka">@mirzo_aka</a>
-        </h1>
-    `);
-});
- */
+
+app.get("/author", (req, res) => {
+    res.render("author", {user: user}); 
+})
 
 const server = hhtp.createServer(app);  //express qigan appni http serverga ulab beradi
 

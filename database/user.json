@@ -1,0 +1,150 @@
+
+{
+  "name": "Humoyun Gulomqodirov",
+  "profession": "Business IT Researcher & IT Specialist",
+  "age": "28",
+  "residence": "South Korea",
+  "address": "Seoul, South Korea",
+  "nationality": "Uzbekistan",
+
+  "languages": [
+    "Uzbek",
+    "English",
+    "Russian",
+    "Korean"
+  ],
+
+  "education": [
+    {
+      "degree": "Bachelor's Degree",
+      "field": "Telecommunications",
+      "institution": "Tashkent University of Information Technologies"
+    },
+    {
+      "degree": "Master's Degree",
+      "field": "Cyber Security",
+      "institution": "Tashkent University of Information Technologies"
+    },
+    {
+      "degree": "PhD Candidate",
+      "field": "Business Information Technology",
+      "institution": "Kookmin University, South Korea"
+    }
+  ],
+
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "Python",
+    "SQL",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Computer Networking",
+    "Cyber Security",
+    "Microsoft Azure"
+  ],
+
+  "extra_skills": [
+    "Network Administration",
+    "IT Infrastructure Management",
+    "Artificial Intelligence",
+    "Prompt Engineering",
+    "Large Language Models",
+    "Research Methodology",
+    "SPSS",
+    "SmartPLS",
+    "Structural Equation Modeling",
+    "Project Management",
+    "Technical Education",
+    "Problem-Based Learning"
+  ],
+
+  "work_place": [
+    "Younine Academy",
+    "Kookmin University"
+  ],
+
+  "work_experience": [
+    {
+      "position": "IT Department Founder & Manager",
+      "organization": "Younine Academy",
+      "description": "Established and managed the IT department, organized educational activities and supported technical development."
+    },
+    {
+      "position": "IT Instructor",
+      "organization": "Younine Academy",
+      "description": "Teaching information technology, computer literacy and programming fundamentals."
+    },
+    {
+      "position": "Network Administrator",
+      "organization": "IT Industry",
+      "description": "Approximately three years of experience in network administration and electronics engineering."
+    }
+  ],
+
+  "service_desc": [
+    "Web Development and Backend Programming",
+    "IT Education and Programming Training",
+    "Network Administration and IT Infrastructure",
+    "AI Integration and Automation",
+    "Technical Research and Data Analysis"
+  ],
+
+  "about_me": "I am an IT specialist, educator and PhD researcher in Business Information Technology at Kookmin University, South Korea. My academic background includes Telecommunications and Cyber Security. I have professional experience in network administration, electronics engineering and IT education. Currently, I am expanding my expertise in JavaScript, Node.js, backend development, artificial intelligence and data-driven research. I am particularly interested in connecting technology, business and education to develop practical solutions to real-world problems.",
+
+  "city": "Seoul",
+
+  "research_interests": [
+    "Artificial Intelligence",
+    "Business Information Technology",
+    "Digital Transformation",
+    "Information Systems",
+    "Cyber Security",
+    "Technology Adoption",
+    "Educational Technology",
+    "Data-Driven Decision Making"
+  ],
+
+  "projects": [
+    {
+      "title": "Smart Water Structure Safety System",
+      "category": "IoT & Embedded Systems",
+      "description": "A research project focused on monitoring water retention structures using laser distance sensors, Arduino and GSM communication."
+    },
+    {
+      "title": "Mobile Payment Adoption Research",
+      "category": "Business IT & Research",
+      "description": "A comparative study of mobile payment adoption in South Korea and Uzbekistan using technology adoption models."
+    },
+    {
+      "title": "Personal Web Application",
+      "category": "Web Development",
+      "description": "Developing a web application using JavaScript, Node.js and Express.js."
+    }
+  ],
+
+  "certifications": [],
+
+  "famous_words": [
+    "Technology is most powerful when it connects knowledge with real-world solutions.",
+    "Learning never stops. Every new skill opens another door.",
+    "The future belongs to those who understand both technology and people."
+  ],
+
+  "famous_name": [
+    "Steve Jobs",
+    "Alan Turing",
+    "Elon Musk"
+  ],
+
+  "social_media": {
+    "github": "",
+    "linkedin": "",
+    "telegram": "",
+    "website": ""
+  }
+}
