@@ -2,7 +2,7 @@ console.log("serverni boshlash");
 
 const express = require("express");
 const app = express();
-const hhtp = require("http");
+const http = require("http");
 const fs = require("fs");
 
 let user;
@@ -42,7 +42,7 @@ app.get("/author", (req, res) => {
     res.render("author", {user: user}); 
 })
 
-const server = hhtp.createServer(app);  //express qigan appni http serverga ulab beradi
+const server = http.createServer(app);  //express qigan appni http serverga ulab beradi
 
 let PORT = 3000;
 

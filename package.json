@@ -2,10 +2,10 @@
   "name": "reja",
   "version": "1.0.0",
   "description": "bu mening 1-loyiham",
-  "main": "server,js",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js", 
+    "dev": "nodemon server.js",
     "train": "nodemon train.js",
     "test": " "
   },
