@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Figma'dagi shrift: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/main.css">
     <link
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
@@ -16,15 +18,16 @@
     <div class="frame">
       <div class="main_frame">
 
-        <!-- ===== CHAP PANEL ===== -->
+        <!--  Chap frame  -->
         <div class="left_frame">
+
+         <!-- left_1: rasm, ism, kasb, ijtimoiy tarmoqlar -->
          <div class="left_1">
             <div class="left_1-1">
                 <img src="/images/profile.png"
-                    width="150px"
-                    height="142px"
-                    alt=""
-
+                    width="156"
+                    height="135"
+                    alt="BEN rasm"
                 />
             </div>
             <div class="left_1-2"><%=user.name%></div>
@@ -37,9 +40,11 @@
             </div>
          </div>
          <div class="marginer"></div>
-         <div class="left_2">
-            <div class="left_2-row">
-                <span class="left_2-label">Age:</span>
+
+         <!-- left_2: Age, Residence, Freelance, Address -->
+         <div class="left_2">           <!--  span matn joy egallaydi qator ichida  ---->
+            <div class="left_2-row">         <!--  div -doim yangi qatordan boshlaydi -->
+               <span class="left_2-label">Age:</span>
                 <span class="left_2-value"><%=user.age%></span>
             </div>
             <div class="left_2-row">
@@ -48,107 +53,210 @@
             </div>
             <div class="left_2-row">
                 <span class="left_2-label">Freelance:</span>
-                <span class="left_2-value green"><%=user.freelance%></span>
+                <span class="left_2-green"><%=user.freelance%></span>
             </div>
             <div class="left_2-row">
                 <span class="left_2-label">Address:</span>
                 <span class="left_2-value"><%=user.address%></span>
             </div>
          </div>
-            <div class="marginer"></div>
-            <div class="left_3">
-                <div class="left_title">Languages</div>
-                <% user.languages_level.forEach(function(item) { %>
-                <div class="bar_row">
-                    <div class="bar_text">
-                        <span><%=item.name%></span>
-                        <span><%=item.level%>%</span>
-                    </div>
-                    <div class="bar_line">
-                        <div class="bar_fill" style="width: <%=item.level%>%;"></div>
-                    </div>
-                </div>
-                <% }) %>
+         <div class="marginer"></div>
+
+         <!-- left_3: Languages -->
+         <div class="left_3">
+            <div class="left_3-title">Languages</div>
+
+            <div class="left_3-text">
+                <span>Uzbek</span>
+                <span>100%</span>
             </div>
-            <div class="marginer"></div>
-            <div class="left_4">
-                <div class="left_title">Skills</div>
-                <% user.skills_level.forEach(function(item) { %>
-                <div class="bar_row">
-                    <div class="bar_text">
-                        <span><%=item.name%></span>
-                        <span><%=item.level%>%</span>
-                    </div>
-                    <div class="bar_line">
-                        <div class="bar_fill" style="width: <%=item.level%>%;"></div>
-                    </div>
-                </div>
-                <% }) %>
+            <div class="left_3-line">
+                <div class="left_3-fill" style="width: 100%;"></div>   <!-- 100% egallashi uchun -->
             </div>
-            <div class="marginer"></div>
-            <div class="left_5">
-                <div class="left_title">Extra Skills</div>
-                <% user.extra_skills.slice(0, 4).forEach(function(item) { %>
-                <div class="left_5-row">
-                    <img src="/assets/icon/check.png" alt="" />
-                    <span><%=item%></span>
-                </div>
-                <% }) %>
+
+            <div class="left_3-text">
+                <span>English</span>
+                <span>80%</span>
             </div>
+            <div class="left_3-line">
+                <div class="left_3-fill" style="width: 80%;"></div>   <!-- 80% egallashi uchun -->
+            </div>
+
+            <div class="left_3-text">
+                <span>Russian</span>
+                <span>70%</span>
+            </div>
+            <div class="left_3-line">
+                <div class="left_3-fill" style="width: 70%;"></div>
+            </div>
+
+            <div class="left_3-text">
+                <span>Korean</span>
+                <span>50%</span>
+            </div>
+            <div class="left_3-line">
+                <div class="left_3-fill" style="width: 50%;"></div>
+            </div>
+         </div>
+         <div class="marginer"></div>
+
+         <!-- left_4: Skills -->
+         <div class="left_4">
+            <div class="left_4-title">Skills</div>
+
+            <div class="left_4-text">
+                <span>HTML</span>
+                <span>90%</span>
+            </div>
+            <div class="left_4-line">
+                <div class="left_4-fill" style="width: 90%;"></div>
+            </div>
+
+            <div class="left_4-text">
+                <span>CSS</span>
+                <span>85%</span>
+            </div>
+            <div class="left_4-line">
+                <div class="left_4-fill" style="width: 85%;"></div>
+            </div>
+
+            <div class="left_4-text">
+                <span>JavaScript</span>
+                <span>75%</span>
+            </div>
+            <div class="left_4-line">
+                <div class="left_4-fill" style="width: 75%;"></div>
+            </div>
+
+            <div class="left_4-text">
+                <span>Node.js</span>
+                <span>70%</span>
+            </div>
+            <div class="left_4-line">
+                <div class="left_4-fill" style="width: 70%;"></div>
+            </div>
+
+            <div class="left_4-text">
+                <span>Python</span>
+                <span>70%</span>
+            </div>
+            <div class="left_4-line">
+                <div class="left_4-fill" style="width: 70%;"></div>
+            </div>
+         </div>
+         <div class="marginer"></div>
+
+         <!-- left_5: Extra Skills -->
+         <div class="left_5">
+            <div class="left_5-title">Extra Skills</div>
+
+            <div class="left_5-row">
+                <img src="/assets/icon/check.png" alt="" />
+                <span>Networking</span>
+            </div>
+            <div class="left_5-row">
+                <img src="/assets/icon/check.png" alt="" />
+                <span>IT Infrastructure</span>
+            </div>
+            <div class="left_5-row">
+                <img src="/assets/icon/check.png" alt="" />
+                <span>Artificial Intelligence</span>
+            </div>
+            <div class="left_5-row">
+                <img src="/assets/icon/check.png" alt="" />
+                <span>Prompt Engineering</span>
+            </div>
+         </div>
+         <div class="marginer"></div>
         </div>
 
         <!-- ===== O'RTA QISM ===== -->
         <div class="midd_frame">
-            <div class="midd_1">
-                <img class="shape" src="/assets/box_images/circle_yellow.png" style="left: 40px; top: 30px;" alt="" />
-                <img class="shape" src="/assets/box_images/circle_green.png" style="left: 470px; top: 50px;" alt="" />
-                <img class="shape" src="/assets/box_images/square_blue.png" style="left: 330px; top: 300px;" alt="" />
-                <img class="shape" src="/assets/box_images/circle_yellow.png" style="left: 500px; top: 340px;" alt="" />
-                <img class="shape" src="/assets/box_images/circle_green.png" style="left: 85px; top: 375px;" alt="" />
-                <img class="shape" src="/assets/box_images/square_yellow.png" style="left: 900px; top: 60px;" alt="" />
-                <img class="shape" src="/assets/box_images/triangle_red.png" style="left: 920px; top: 380px;" alt="" />
 
-                <div class="midd_1-1">
-                    <div class="midd_1-title"><%=user.hero_title%></div>
-                    <div class="midd_1-text"><%=user.hero_text%></div>
-                    <div class="midd_1-btn">
-                        HIRE ME
-                        <img src="/assets/btn_icon/arrow.png" alt="" />
-                    </div>
+            <!-- midd_1: katta oq blok (hero) -->
+            <div class="midd_1">
+                <!-- bezak shakllar: tepada bitta qatorda -->
+                <div class="midd_1-shapes">
+                    <img src="/assets/box_images/circle_yellow.png" alt="" />
+                    <img src="/assets/box_images/square_blue.png" alt="" />
+                    <img src="/assets/box_images/circle_green.png" alt="" />
+                    <img src="/assets/box_images/triangle_red.png" alt="" />
+                    <img src="/assets/box_images/square_yellow.png" alt="" />
+                    <img src="/assets/box_images/circle_yellow.png" alt="" />
+                    <img src="/assets/box_images/circle_green.png" alt="" />
                 </div>
-                <div class="midd_1-2">
-                    <img src="/images/hero.png" width="330" height="420" alt="" />
+
+                <div class="midd_1-title"><%=user.hero_title%></div>
+                <div class="midd_1-text"><%=user.hero_text%></div>
+                <div class="midd_1-btn">
+                    HIRE ME
+                    <img src="/assets/btn_icon/arrow.png" alt="" />
                 </div>
+                <img class="midd_1-img" src="/images/hero.png" alt="" />
             </div>
 
+            <!-- midd_2: My Services sarlavhasi -->
             <div class="midd_2">
                 <div class="midd_2-title">My Services</div>
                 <div class="midd_2-text">I help people and organisations with web development, IT education, networks, AI and research.</div>
             </div>
 
+            <!-- midd_3: 6 ta xizmat kartochkasi -->
             <div class="midd_3">
-                <% user.services.forEach(function(item) { %>
                 <div class="midd_3-box">
-                    <img src="/assets/icon/<%=item.icon%>.png" alt="" />
-                    <div class="midd_3-title"><%=item.title%></div>
-                    <div class="midd_3-text"><%=item.desc%></div>
+                    <img src="/assets/icon/web.png" alt="" />
+                    <div class="midd_3-title">Web Development</div>
+                    <div class="midd_3-text">Node.js, Express.js</div>
                 </div>
-                <% }) %>
+
+                <div class="midd_3-box">
+                    <img src="/assets/icon/education.png" alt="" />
+                    <div class="midd_3-title">IT Education</div>
+                    <div class="midd_3-text">Programming, Computer Literacy</div>
+                </div>
+
+                <div class="midd_3-box">
+                    <img src="/assets/icon/network.png" alt="" />
+                    <div class="midd_3-title">Network Administration</div>
+                    <div class="midd_3-text">IT Infrastructure</div>
+                </div>
+
+                <div class="midd_3-box">
+                    <img src="/assets/icon/ai.png" alt="" />
+                    <div class="midd_3-title">AI Integration</div>
+                    <div class="midd_3-text">Automation, LLMs</div>
+                </div>
+
+                <div class="midd_3-box">
+                    <img src="/assets/icon/data.png" alt="" />
+                    <div class="midd_3-title">Data Analysis</div>
+                    <div class="midd_3-text">SPSS, SmartPLS</div>
+                </div>
+
+                <div class="midd_3-box">
+                    <img src="/assets/icon/security.png" alt="" />
+                    <div class="midd_3-title">Cyber Security</div>
+                    <div class="midd_3-text">Network Security</div>
+                </div>
             </div>
         </div>
 
         <!-- ===== O'NG PANEL ===== -->
         <div class="right_frame">
+
+            <!-- right_1: tepadagi oy ikonkasi -->
             <div class="right_1">
                 <img src="/assets/menu_icon/moon.png" alt="moon" />
             </div>
+
+            <!-- right_2: menyu ikonkalari (doira ichida) -->
             <div class="right_2">
-                <img src="/assets/menu_icon/home.png" alt="home" title="Home" />
-                <img src="/assets/menu_icon/portfolio.png" alt="portfolio" title="Portfolio" />
-                <img src="/assets/menu_icon/education.png" alt="education" title="Education" />
-                <img src="/assets/menu_icon/experience.png" alt="experience" title="Experience" />
-                <img src="/assets/menu_icon/blog.png" alt="blog" title="Blog" />
-                <img src="/assets/menu_icon/contact.png" alt="contact" title="Contact" />
+                <div class="right_2-home"><img src="/assets/menu_icon/home.png" alt="home" /></div>
+                <div class="right_2-icon"><img src="/assets/menu_icon/portfolio.png" alt="portfolio" /></div>
+                <div class="right_2-icon"><img src="/assets/menu_icon/education.png" alt="education" /></div>
+                <div class="right_2-icon"><img src="/assets/menu_icon/experience.png" alt="experience" /></div>
+                <div class="right_2-icon"><img src="/assets/menu_icon/blog.png" alt="blog" /></div>
+                <div class="right_2-icon"><img src="/assets/menu_icon/contact.png" alt="contact" /></div>
             </div>
         </div>
 
