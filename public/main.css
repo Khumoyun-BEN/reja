@@ -1,31 +1,26 @@
-/* ===================================================
-   UMUMIY QUTILAR
-   =================================================== */
 
-/* eng tashqi fon */
 .frame {
   width: 100%;
-  height: 100%;
-  position: relative;
   display: flex;
-  flex-direction: row;
   justify-content: center;
   background: #f2f0f0;
 }
 
-/* asosiy 1440px li quti: chap + o'rta + o'ng */
-.frame .main_frame {
+
+.main_frame {
   position: relative;
   width: 1440px;
   height: 1315px;
   display: flex;
   flex-direction: row;
-  align-items: flex-start;   /* hamma bloklar tepadan boshlanadi (Figma'dagidek) */
+  align-items: flex-start;   /* hamma bloklar tepadan boshlanadi */
   margin-top: 2px;
   background: #f0f0f6;
 }
 
-/* chap oq panel */
+
+/* qani left framedan boshlanadi */
+
 .main_frame .left_frame {
   position: relative;
   width: 305px;
@@ -35,117 +30,80 @@
   background-color: white;
 }
 
-/* o'rtadagi katta qism */
-.main_frame .midd_frame {
-  position: relative;
-  width: 970px;
-  height: 1276px;            /* 1256 + oxirgi kartochkalar ostidagi 20px */
-  margin-top: 3px;
-  margin-left: 30px;
-  margin-right: 27px;
-  display: flex;
-  flex-direction: column;
-}
-
-/* o'ng ingichka panel */
-.main_frame .right_frame {
-  position: relative;
-  width: 108px;
-  height: 1315px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background-color: #fafafa;
-}
-
-
-/* ===================================================
-   CHAP PANEL
-   =================================================== */
-
-/* bo'limlar orasidagi ingichka kulrang chiziq */
-.main_frame .marginer {
-  position: relative;
+/* marginerlarni alohida (chapdegi chiziqlar) aqua bluedan orqaga qaytarishni unutib qoyme */
+.left_frame .marginer {
   width: 220px;
   height: 0px;
   margin-left: 47px;
   margin-top: 25px;
-  margin-bottom: 23.5px;     /* 23.5 + chiziq 1.5 = 25 */
+  margin-bottom: 23.5px;   
   border-top: 1.5px solid #f0f0f6;
 }
 
-/* ---------- left_1: rasm, ism, kasb, ikonkalar ---------- */
+/* rasm, ism, kasb, ikonlar */
 
-.main_frame .left_1 {
-  position: relative;
+.left_frame .profile_frame {
   width: 228px;
   height: 253px;
   margin-top: 47px;
   margin-left: 47px;
-  margin-bottom: 29px;       /* rasm bloki bilan 1-chiziq orasi 54px bo'lishi uchun */
+  margin-bottom: 29px;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-/* profil rasmi */
-.main_frame .left_1 .left_1-1 {
-  position: relative;
+/* dumaloq rasm trump akani */
+.left_frame .profile_img {
   width: 156px;
   height: 135px;
   margin-bottom: 27px;
 }
 
-.main_frame .left_1 .left_1-1 img {
+.left_frame .profile_img img {
   border-radius: 50%;        /* rasm dumaloq bo'ladi */
-  object-fit: cover;         /* rasm cho'zilmaydi, qirqiladi */
+  object-fit: cover;         /* rasm cho'zilmaydi */
 }
 
 /* ism */
-.main_frame .left_frame .left_1-2 {
-  position: relative;
+.left_frame .profile_name {
   height: 21px;
   margin-bottom: 6px;
-  font-family: 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;    /*  check qip qoyishim kere shu shriftni eslatma */
   font-weight: 500;
   font-size: 18px;
   line-height: 21px;
-  text-transform: capitalize;
   color: #2b2b2b;
 }
 
 /* kasb */
-.main_frame .left_frame .left_1-3 {
-  position: relative;
+.left_frame .profile_job {
   height: 24px;
   margin-bottom: 18px;
   font-family: 'Inter', sans-serif;
   font-size: 15px;
   line-height: 24px;
-  text-transform: capitalize;
   color: #767676;
 }
 
-/* ijtimoiy tarmoq ikonkalari qatori */
-.main_frame .left_frame .left-icons {
-  position: relative;
+/* linked insta git linklari */
+.left_frame .social_icons {
   height: 22px;
   display: flex;
   flex-direction: row;
 }
 
-/* har bir ikonka */
-.main_frame .left_frame .left-icons img {
+/* ikonka (link) */
+.left_frame .social_icons img {
   width: 22px;
   height: 22px;
   margin-left: 8px;
   margin-right: 8px;
 }
 
-/* ---------- left_2: Age, Residence, Freelance, Address ---------- */
+/*left_frame .pdata_frame personal datalar ism, vaho kazo*/
 
-.main_frame .left_2 {
-  position: relative;
+.left_frame .pdata_frame {
   width: 221px;
   height: 126px;
   margin-left: 47px;
@@ -154,8 +112,8 @@
   justify-content: space-between;   /* 4 qatorni teng taqsimlaydi */
 }
 
-/* bitta qator: chapda sariq yorliq, o'ngda qiymat */
-.main_frame .left_frame .left_2-row {
+/* bitta qatorcha - chapda belgisi, o'ngdan valuesiga */
+.left_frame .pdata_row {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -165,36 +123,35 @@
   color: #2b2b2b;
 }
 
-/* sariq yorliq: Age:, Residence: ... */
-.main_frame .left_frame .left_2-label {
+/* sariq rang age boshlangan frame ustidagi */
+.left_frame .pdata_label {
   padding-left: 5px;
   padding-right: 8px;
   background-color: #ffb400;
 }
 
-/* oddiy qiymat: 28, South Korea ... */
-.main_frame .left_frame .left_2-value {
+/* yoshim 28, South Korea deb boshlangan joy */
+.left_frame .pdata_value {
   color: #2b2b2b;
 }
 
-/* yashil qiymat: Available */
-.main_frame .left_frame .left_2-green {
+/* Availableni ustidagi yashil rang */
+.left_frame .pdata_green {
   color: #7eb942;
 }
 
-/* ---------- left_3: Languages ---------- */
+/* .left_frame .languages_frame — tillar Languages frame */
 
-.main_frame .left_frame .left_3 {
-  position: relative;
+.left_frame .languages_frame {
   width: 220px;
-  height: 196px;             /* Figma'da 3 til (153px), bizda 4 til */
+  height: 196px;             /* 4 tala til uchun */
   margin-left: 47px;
   display: flex;
   flex-direction: column;
 }
 
-/* "Languages" sarlavhasi */
-.main_frame .left_frame .left_3-title {
+/* Languages title chasi uchun */
+.left_frame .languages_title {
   height: 22px;
   margin-bottom: 15px;
   font-family: 'Inter', sans-serif;
@@ -204,21 +161,21 @@
   color: #2b2b2b;
 }
 
-/* til nomi va foiz: "Uzbek ... 100%" */
-.main_frame .left_frame .left_3-text {
+/* tildi nomlari va tagidagi foizlari niki */
+.left_frame .languages_text {
+  height: 24px;
+  margin-bottom: 5px;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  height: 24px;
-  margin-bottom: 5px;
   font-family: 'Inter', sans-serif;
   font-size: 15px;
   line-height: 24px;
   color: #767676;
 }
 
-/* bo'sh chiziq (sariq ramka) */
-.main_frame .left_frame .left_3-line {
+/* bo'sh chiziq - sariq ramka */
+.left_frame .languages_line {
   width: 220px;
   height: 4px;
   margin-bottom: 9px;
@@ -228,17 +185,16 @@
   box-sizing: border-box;
 }
 
-/* chiziqning to'lgan sariq qismi */
-.main_frame .left_frame .left_3-fill {
+/* ustiga chizilyatkan chiziqnsariq foizdagi */
+.left_frame .languages_fill {
   height: 2px;
   background-color: #ffb400;
   border-radius: 30px;
 }
 
-/* ---------- left_4: Skills ---------- */
+                                    /* Skills framei boshlanyapti  */
 
-.main_frame .left_frame .left_4 {
-  position: relative;
+.left_frame .skills_frame {
   width: 220px;
   height: 242px;
   margin-left: 47px;
@@ -246,8 +202,8 @@
   flex-direction: column;
 }
 
-/* "Skills" sarlavhasi */
-.main_frame .left_frame .left_4-title {
+/* title sarlavhasi aynan skillniki */
+.left_frame .skills_title {
   height: 22px;
   margin-bottom: 15px;
   font-family: 'Inter', sans-serif;
@@ -257,21 +213,21 @@
   color: #2b2b2b;
 }
 
-/* ko'nikma nomi va foiz: "HTML ... 90%" */
-.main_frame .left_frame .left_4-text {
+                                  /* skillardagi foizlar */
+.left_frame .skills_text {
+  height: 24px;
+  margin-bottom: 5px;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  height: 24px;
-  margin-bottom: 5px;
   font-family: 'Inter', sans-serif;
   font-size: 15px;
   line-height: 24px;
   color: #767676;
 }
 
-/* bo'sh chiziq (sariq ramka) */
-.main_frame .left_frame .left_4-line {
+/* bo'sh chiziq sariqdegi  ramkacha */
+.left_frame .skills_line {
   width: 220px;
   height: 4px;
   margin-bottom: 10px;
@@ -281,17 +237,16 @@
   box-sizing: border-box;
 }
 
-/* chiziqning to'lgan sariq qismi */
-.main_frame .left_frame .left_4-fill {
+/* skilldegi sariq qismi tolgan chiziqdagi alohida */
+.left_frame .skills_fill {
   height: 2px;
   background-color: #ffb400;
   border-radius: 30px;
 }
 
-/* ---------- left_5: Extra Skills ---------- */
+                                /* Extra Skills boshlanyapti shetdan */
 
-.main_frame .left_frame .left_5 {
-  position: relative;
+.left_frame .extra_frame {
   width: 186px;
   height: 148px;
   margin-left: 47px;
@@ -299,8 +254,8 @@
   flex-direction: column;
 }
 
-/* "Extra Skills" sarlavhasi */
-.main_frame .left_frame .left_5-title {
+/* title joyi extra skillga */
+.left_frame .extra_title {
   height: 22px;
   margin-bottom: 15px;
   font-family: 'Inter', sans-serif;
@@ -310,60 +265,69 @@
   color: #2b2b2b;
 }
 
-/* bitta qator: ikonka + matn */
-.main_frame .left_frame .left_5-row {
+/* ikonka va text joyi extra skillga */
+.left_frame .extra_row {
+  height: 24px;
+  margin-bottom: 5px;
   display: flex;
   flex-direction: row;
   align-items: center;
-  height: 24px;
-  margin-bottom: 5px;
   font-family: 'Inter', sans-serif;
   font-size: 15px;
   line-height: 24px;
   color: #767676;
 }
 
-/* qator boshidagi kichik sariq ikonka */
-.main_frame .left_frame .left_5-row img {
+
+.left_frame .extra_row img {
   width: 15px;
   height: 15px;
   margin-right: 15px;
 }
 
 
-/* ===================================================
-   O'RTA QISM
-   =================================================== */
+                          /* midd frame boshlanadi left chap taraf tugadu */
 
-/* ---------- midd_1: katta oq blok (hero) ---------- */
-/* ichidagi hamma narsa Figma'dagi X va Y bo'yicha qo'yilgan (left / top) */
+.main_frame .midd_frame {
+  position: relative;
+  width: 970px;
+  height: 1276px;
+  margin-top: 3px;
+  margin-left: 30px;
+  margin-right: 27px;
+  display: flex;
+  flex-direction: column;
+}
 
-.main_frame .midd_frame .midd_1 {
+                  /* katta oq block */
+                    /* ichidagi narsalar Figma'dan copy paste qilingan */
+
+.midd_frame .top_frame {
   position: relative;
   width: 970px;
   height: 454px;
   background-color: white;
 }
 
-/* bezak shakllar qatori (doira, kvadrat, uchburchak) */
-.main_frame .midd_frame .midd_1-shapes {
+/* yumaloqchalar  qatori */
+.midd_frame .shapes_row {
   position: absolute;
   left: 56px;
   top: 40px;
   display: flex;
-  flex-direction: row;     /* hammasi bitta qatorda, yonma-yon */
+  flex-direction: row;
   align-items: center;
 }
 
-/* qatordagi har bir shakl */
-.main_frame .midd_frame .midd_1-shapes img {
+/* yumaloqchalar qatori */
+.midd_frame .shapes_row img {
   width: 16px;
   height: 16px;
-  margin-right: 20px;      /* shakllar orasidagi joy */
+  margin-right: 20px;
 }
 
-/* katta sarlavha */
-.main_frame .midd_frame .midd_1-title {
+/* "it  Specialist va PhD Researcher  */
+.midd_frame .hero_title {
   position: absolute;
   left: 56px;
   top: 99px;
@@ -375,8 +339,8 @@
   color: #2b2b2b;
 }
 
-/* sarlavha ostidagi matn */
-.main_frame .midd_frame .midd_1-text {
+                      /* glavniy title tagidagi text  */
+.midd_frame .hero_text {
   position: absolute;
   left: 61px;
   top: 233px;
@@ -387,15 +351,14 @@
   color: #767676;
 }
 
-/* HIRE ME tugmasi */
-.main_frame .midd_frame .midd_1-btn {
+                      /* hire me sariq tugma */
+.midd_frame .hero_btn {
   position: absolute;
   left: 56px;
   top: 341px;
   width: 154px;
   height: 51px;
   display: flex;
-  flex-direction: row;
   justify-content: center;
   align-items: center;
   border-radius: 5px;
@@ -406,26 +369,26 @@
   background-color: #ffb400;
 }
 
-/* tugmadagi strelka */
-.main_frame .midd_frame .midd_1-btn img {
+
+.midd_frame .hero_btn img {
   width: 16px;
   height: 16px;
   margin-left: 9px;
 }
 
-/* o'ngdagi katta rasm */
-.main_frame .midd_frame .midd_1-img {
+/* face_frame — Trump boboni katta rasmi*/
+.midd_frame .face_frame {
   position: absolute;
   left: 583px;
   top: 16px;
   width: 326px;
   height: 438px;
+  object-fit: cover;
 }
 
-/* ---------- midd_2: My Services sarlavhasi ---------- */
+/* My Services  */
 
-.main_frame .midd_frame .midd_2 {
-  position: relative;
+.midd_frame .center_frame {
   width: 970px;
   margin-top: 149px;
   display: flex;
@@ -433,8 +396,8 @@
   align-items: center;
 }
 
-/* "My Services" */
-.main_frame .midd_frame .midd_2-title {
+
+.midd_frame .center_title {
   height: 40px;
   font-family: 'Inter', sans-serif;
   font-weight: 700;
@@ -443,8 +406,8 @@
   color: #2b2b2b;
 }
 
-/* sarlavha ostidagi qisqa matn */
-.main_frame .midd_frame .midd_2-text {
+/* service ni matncasi */
+.midd_frame .center_text {
   width: 438px;
   height: 68px;
   margin-top: 25px;
@@ -455,21 +418,19 @@
   color: #767676;
 }
 
-/* ---------- midd_3: 6 ta xizmat kartochkasi ---------- */
+    /* midd pastdagi dagi lower frame columndan kora row wrap 6 ta kartochka */
 
-.main_frame .midd_frame .midd_3 {
-  position: relative;
+.midd_frame .lower_frame {
   width: 970px;
   margin-top: 50px;
   display: flex;
   flex-direction: row;
-  flex-wrap: wrap;                  /* 3 tadan keyin keyingi qatorga o'tadi */
-  justify-content: space-between;   /* kartochkalar orasi 20px bo'ladi */
+  flex-wrap: wrap;                  /* 3 tadan keyin keyingi qatorga haydedi */
+  justify-content: space-between;   
 }
 
-/* bitta oq kartochka */
-.main_frame .midd_frame .midd_3-box {
-  position: relative;
+
+.midd_frame .service_box {
   width: 310px;
   height: 225px;
   margin-bottom: 20px;
@@ -479,15 +440,15 @@
   background-color: white;
 }
 
-/* kartochkadagi sariq ikonka */
-.main_frame .midd_frame .midd_3-box img {
+
+.midd_frame .service_box img {
   width: 68px;
   height: 68px;
   margin-top: 28px;
 }
 
-/* kartochka sarlavhasi */
-.main_frame .midd_frame .midd_3-title {
+/*  kartochkalar title lari */
+.midd_frame .service_title {
   margin-top: 26px;
   font-family: 'Inter', sans-serif;
   font-weight: 500;
@@ -496,8 +457,8 @@
   color: #2b2b2b;
 }
 
-/* kartochka ostidagi kulrang matn */
-.main_frame .midd_frame .midd_3-text {
+/* tagidegi seriy matnlarni olaman */
+.midd_frame .service_text {
   margin-top: 15px;
   font-family: 'Inter', sans-serif;
   font-size: 15px;
@@ -506,36 +467,42 @@
 }
 
 
-/* ===================================================
-   O'NG PANEL
-   =================================================== */
+                              /*  ong taraf right frame figma cssi */
 
-/* ---------- right_1: tepadagi oy ikonkasi ---------- */
-
-.main_frame .right_frame .right_1 {
+.main_frame .right_frame {
   position: relative;
+  width: 108px;
+  height: 1315px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fafafa;
+}
+
+/* yarim oy */
+
+.right_frame .moon_frame {
   width: 30px;
   height: 30px;
   margin-top: 50px;
 }
 
-.main_frame .right_frame .right_1 img {
+.right_frame .moon_frame img {
   width: 30px;
   height: 30px;
 }
 
-/* ---------- right_2: menyu ikonkalari ---------- */
+/* menyuchalari  */
 
-.main_frame .right_frame .right_2 {
-  position: relative;
+.right_frame .menu_frame {
   margin-top: 212px;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-/* Home — sariq doira */
-.main_frame .right_frame .right_2-home {
+/* Homeniki sariq yumalogi */
+.right_frame .menu_home {
   width: 40px;
   height: 40px;
   margin-bottom: 43px;
@@ -546,8 +513,8 @@
   background-color: #ffb400;
 }
 
-/* qolgan ikonkalar — kulrang doira */
-.main_frame .right_frame .right_2-icon {
+/* qolganlari kulranglar */
+.right_frame .menu_icon {
   width: 40px;
   height: 40px;
   margin-bottom: 43px;
@@ -558,8 +525,8 @@
   background-color: #f0f0f6;
 }
 
-/* doira ichidagi ikonka */
-.main_frame .right_frame .right_2 img {
+/* yumaloqni ichidagi iconca cha */
+.right_frame .menu_frame img {
   width: 18px;
   height: 18px;
 }

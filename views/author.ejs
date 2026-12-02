@@ -2,15 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Figma'dagi shrift: Inter -->
+    
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/main.css">
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-      rel="stylesheet"
-    />
     <title>Portfolio</title>
   </head>
 
@@ -18,253 +13,261 @@
     <div class="frame">
       <div class="main_frame">
 
-        <!--  Chap frame  -->
+        
         <div class="left_frame">
 
-         <!-- left_1: rasm, ism, kasb, ijtimoiy tarmoqlar -->
-         <div class="left_1">
-            <div class="left_1-1">
-                <img src="/images/profile.png"
-                    width="156"
-                    height="135"
-                    alt="BEN rasm"
-                />
+          
+          <div class="profile_frame">
+            <div class="profile_img">
+              <img src="/images/profile.png" width="156" height="135" alt="BEN rasm" />
             </div>
-            <div class="left_1-2"><%=user.name%></div>
-            <div class="left_1-3"><%=user.profession%></div>
-            <div class="left-icons">
-                <img src="/assets/icon/github.png" alt="github" />
-                <img src="/assets/icon/linkedin.png" alt="linkedin" />
-                <img src="/assets/icon/telegram.png" alt="telegram" />
-                <img src="/assets/icon/website.png" alt="website" />
-            </div>
-         </div>
-         <div class="marginer"></div>
+            <div class="profile_name"><%=user.name%></div>
+            <div class="profile_job"><%=user.profession%></div>
 
-         <!-- left_2: Age, Residence, Freelance, Address -->
-         <div class="left_2">           <!--  span matn joy egallaydi qator ichida  ---->
-            <div class="left_2-row">         <!--  div -doim yangi qatordan boshlaydi -->
-               <span class="left_2-label">Age:</span>
-                <span class="left_2-value"><%=user.age%></span>
+            
+            <div class="social_icons">
+              <a href="https://www.linkedin.com/in/humoyun-g-ulomqodirov-72b3b3278/" target="_blank"><img src="/assets/icon/linkedin.png" alt="linkedin" /></a>
+              <a href="https://www.instagram.com/humoyun_gulomqodirov/" target="_blank"><img src="/assets/icon/instagram.png" alt="instagram" /></a>
+              <a href="https://t.me/mirzo_aka" target="_blank"><img src="/assets/icon/telegram.png" alt="telegram" /></a>
+              <a href="https://github.com/Khumoyun-BEN" target="_blank"><img src="/assets/icon/github.png" alt="github" /></a>
             </div>
-            <div class="left_2-row">
-                <span class="left_2-label">Residence:</span>
-                <span class="left_2-value"><%=user.residence%></span>
-            </div>
-            <div class="left_2-row">
-                <span class="left_2-label">Freelance:</span>
-                <span class="left_2-green"><%=user.freelance%></span>
-            </div>
-            <div class="left_2-row">
-                <span class="left_2-label">Address:</span>
-                <span class="left_2-value"><%=user.address%></span>
-            </div>
-         </div>
-         <div class="marginer"></div>
+          </div>
+          <div class="marginer"></div>
 
-         <!-- left_3: Languages -->
-         <div class="left_3">
-            <div class="left_3-title">Languages</div>
-
-            <div class="left_3-text">
-                <span>Uzbek</span>
-                <span>100%</span>
+          
+          <div class="pdata_frame">          <!--  span matn joy egallaydi qator ichida  -->
+            <div class="pdata_row">          <!--  div -doim yangi qatordan boshlaydi -->
+              <span class="pdata_label">Age:</span>
+              <span class="pdata_value"><%=user.age%></span>
             </div>
-            <div class="left_3-line">
-                <div class="left_3-fill" style="width: 100%;"></div>   <!-- 100% egallashi uchun -->
+            <div class="pdata_row">
+              <span class="pdata_label">Residence:</span>
+              <span class="pdata_value"><%=user.residence%></span>
+            </div>
+            <div class="pdata_row">
+              <span class="pdata_label">Freelance:</span>
+              <span class="pdata_green"><%=user.freelance%></span>
+            </div>
+            <div class="pdata_row">
+              <span class="pdata_label">Address:</span>
+              <span class="pdata_value"><%=user.address%></span>
+            </div>
+          </div>
+          <div class="marginer"></div>
+
+         
+          <div class="languages_frame">
+            <div class="languages_title">Languages</div>
+
+            <div class="languages_text">
+              <span>Uzbek</span>
+              <span>100%</span>
+            </div>
+            <div class="languages_line">
+              <div class="languages_fill" style="width: 100%;"></div>   <!-- 100% egallashi uchun -->
             </div>
 
-            <div class="left_3-text">
-                <span>English</span>
-                <span>80%</span>
+            <div class="languages_text">
+              <span>English</span>
+              <span>80%</span>
             </div>
-            <div class="left_3-line">
-                <div class="left_3-fill" style="width: 80%;"></div>   <!-- 80% egallashi uchun -->
-            </div>
-
-            <div class="left_3-text">
-                <span>Russian</span>
-                <span>70%</span>
-            </div>
-            <div class="left_3-line">
-                <div class="left_3-fill" style="width: 70%;"></div>
+            <div class="languages_line">
+              <div class="languages_fill" style="width: 80%;"></div>    <!-- 80% egallashi uchun -->
             </div>
 
-            <div class="left_3-text">
-                <span>Korean</span>
-                <span>50%</span>
+            <div class="languages_text">
+              <span>Russian</span>
+              <span>70%</span>
             </div>
-            <div class="left_3-line">
-                <div class="left_3-fill" style="width: 50%;"></div>
-            </div>
-         </div>
-         <div class="marginer"></div>
-
-         <!-- left_4: Skills -->
-         <div class="left_4">
-            <div class="left_4-title">Skills</div>
-
-            <div class="left_4-text">
-                <span>HTML</span>
-                <span>90%</span>
-            </div>
-            <div class="left_4-line">
-                <div class="left_4-fill" style="width: 90%;"></div>
+            <div class="languages_line">
+              <div class="languages_fill" style="width: 70%;"></div>
             </div>
 
-            <div class="left_4-text">
-                <span>CSS</span>
-                <span>85%</span>
+            <div class="languages_text">
+              <span>Korean</span>
+              <span>50%</span>
             </div>
-            <div class="left_4-line">
-                <div class="left_4-fill" style="width: 85%;"></div>
+            <div class="languages_line">
+              <div class="languages_fill" style="width: 50%;"></div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+
+          
+          <div class="skills_frame">
+            <div class="skills_title">Skills</div>
+
+            <div class="skills_text">
+              <span>HTML</span>
+              <span>90%</span>
+            </div>
+            <div class="skills_line">
+              <div class="skills_fill" style="width: 90%;"></div>
             </div>
 
-            <div class="left_4-text">
-                <span>JavaScript</span>
-                <span>75%</span>
+            <div class="skills_text">
+              <span>CSS</span>
+              <span>85%</span>
             </div>
-            <div class="left_4-line">
-                <div class="left_4-fill" style="width: 75%;"></div>
-            </div>
-
-            <div class="left_4-text">
-                <span>Node.js</span>
-                <span>70%</span>
-            </div>
-            <div class="left_4-line">
-                <div class="left_4-fill" style="width: 70%;"></div>
+            <div class="skills_line">
+              <div class="skills_fill" style="width: 85%;"></div>
             </div>
 
-            <div class="left_4-text">
-                <span>Python</span>
-                <span>70%</span>
+            <div class="skills_text">
+              <span>JavaScript</span>
+              <span>75%</span>
             </div>
-            <div class="left_4-line">
-                <div class="left_4-fill" style="width: 70%;"></div>
+            <div class="skills_line">
+              <div class="skills_fill" style="width: 75%;"></div>
             </div>
-         </div>
-         <div class="marginer"></div>
 
-         <!-- left_5: Extra Skills -->
-         <div class="left_5">
-            <div class="left_5-title">Extra Skills</div>
+            <div class="skills_text">
+              <span>Node.js</span>
+              <span>70%</span>
+            </div>
+            <div class="skills_line">
+              <div class="skills_fill" style="width: 70%;"></div>
+            </div>
 
-            <div class="left_5-row">
-                <img src="/assets/icon/check.png" alt="" />
-                <span>Networking</span>
+            <div class="skills_text">
+              <span>Python</span>
+              <span>70%</span>
             </div>
-            <div class="left_5-row">
-                <img src="/assets/icon/check.png" alt="" />
-                <span>IT Infrastructure</span>
+            <div class="skills_line">
+              <div class="skills_fill" style="width: 70%;"></div>
             </div>
-            <div class="left_5-row">
-                <img src="/assets/icon/check.png" alt="" />
-                <span>Artificial Intelligence</span>
+          </div>
+          <div class="marginer"></div>
+
+          
+          <div class="extra_frame">
+            <div class="extra_title">Extra Skills</div>
+
+            <div class="extra_row">
+              <img src="/assets/icon/check.png" alt="" />
+              <span>Networking</span>
             </div>
-            <div class="left_5-row">
-                <img src="/assets/icon/check.png" alt="" />
-                <span>Prompt Engineering</span>
+            <div class="extra_row">
+              <img src="/assets/icon/check.png" alt="" />
+              <span>IT Infrastructure</span>
             </div>
-         </div>
-         <div class="marginer"></div>
+            <div class="extra_row">
+              <img src="/assets/icon/check.png" alt="" />
+              <span>Artificial Intelligence</span>
+            </div>
+            <div class="extra_row">
+              <img src="/assets/icon/check.png" alt="" />
+              <span>Prompt Engineering</span>
+            </div>
+          </div>
+          <div class="marginer"></div>
         </div>
 
-        <!-- ===== O'rta frame ===== -->
+      <!-- orta frame boshlandi -->
         <div class="midd_frame">
 
-            <!-- midd_1: katta oq blok (hero) -->
-            <div class="midd_1">
-                <!-- bezak shakllar: tepada bitta qatorda -->
-                <div class="midd_1-shapes">
-                    <img src="/assets/box_images/circle_yellow.png" alt="" />
-                    <img src="/assets/box_images/square_blue.png" alt="" />
-                    <img src="/assets/box_images/circle_green.png" alt="" />
-                    <img src="/assets/box_images/triangle_red.png" alt="" />
-                    <img src="/assets/box_images/square_yellow.png" alt="" />
-                    <img src="/assets/box_images/circle_yellow.png" alt="" />
-                    <img src="/assets/box_images/circle_green.png" alt="" />
-                </div>
+          
+          <div class="top_frame">
 
-                <div class="midd_1-title"><%=user.hero_title%></div>
-                <div class="midd_1-text"><%=user.hero_text%></div>
-                <div class="midd_1-btn">
-                    HIRE ME
-                    <img src="/assets/btn_icon/arrow.png" alt="" />
-                </div>
-                <img class="midd_1-img" src="/images/hero.png" alt="" />
+            
+            <div class="shapes_row">
+              <img src="/assets/box_images/circle_yellow.png" alt="" />
+              <img src="/assets/box_images/square_blue.png" alt="" />
+              <img src="/assets/box_images/circle_green.png" alt="" />
+              <img src="/assets/box_images/triangle_red.png" alt="" />
+              <img src="/assets/box_images/square_yellow.png" alt="" />
+              <img src="/assets/box_images/circle_yellow.png" alt="" />
+              <img src="/assets/box_images/circle_green.png" alt="" />
             </div>
 
-            <!-- midd_2: My Services sarlavhasi -->
-            <div class="midd_2">
-                <div class="midd_2-title">My Services</div>
-                <div class="midd_2-text">I help people and organisations with web development, IT education, networks, AI and research.</div>
+            <div class="hero_title"><%=user.hero_title%></div>
+            <div class="hero_text"><%=user.hero_text%></div>
+            <div class="hero_btn">
+              HIRE ME
+              <img src="/assets/btn_icon/arrow.png" alt="" />
             </div>
 
-            <!-- midd_3: 6 ta xizmat kartochkasi -->
-            <div class="midd_3">
-                <div class="midd_3-box">
-                    <img src="/assets/icon/web.png" alt="" />
-                    <div class="midd_3-title">Web Development</div>
-                    <div class="midd_3-text">Node.js, Express.js</div>
-                </div>
+            <!-- katta rasm -->
+            <img class="face_frame" src="/images/hero.png" alt="" />
+          </div>
 
-                <div class="midd_3-box">
-                    <img src="/assets/icon/education.png" alt="" />
-                    <div class="midd_3-title">IT Education</div>
-                    <div class="midd_3-text">Programming, Computer Literacy</div>
-                </div>
+          
+          <div class="center_frame">
+            <div class="center_title">My Services</div>
+            <div class="center_text">I help people and organisations with web development, IT education, networks, AI and research.</div>
+          </div>
 
-                <div class="midd_3-box">
-                    <img src="/assets/icon/network.png" alt="" />
-                    <div class="midd_3-title">Network Administration</div>
-                    <div class="midd_3-text">IT Infrastructure</div>
-                </div>
-
-                <div class="midd_3-box">
-                    <img src="/assets/icon/ai.png" alt="" />
-                    <div class="midd_3-title">AI Integration</div>
-                    <div class="midd_3-text">Automation, LLMs</div>
-                </div>
-
-                <div class="midd_3-box">
-                    <img src="/assets/icon/data.png" alt="" />
-                    <div class="midd_3-title">Data Analysis</div>
-                    <div class="midd_3-text">SPSS, SmartPLS</div>
-                </div>
-
-                <div class="midd_3-box">
-                    <img src="/assets/icon/security.png" alt="" />
-                    <div class="midd_3-title">Cyber Security</div>
-                    <div class="midd_3-text">Network Security</div>
-                </div>
+          <!-- lower_framega otaman -->
+          <div class="lower_frame">
+            <div class="service_box">
+              <img src="/assets/icon/web.png" alt="" />
+              <div class="service_title">Web Development</div>
+              <div class="service_text">Node.js, Express.js</div>
             </div>
+
+            <div class="service_box">
+              <img src="/assets/icon/education.png" alt="" />
+              <div class="service_title">IT Education</div>
+              <div class="service_text">Programming, Computer Literacy</div>
+            </div>
+
+            <div class="service_box">
+              <img src="/assets/icon/network.png" alt="" />
+              <div class="service_title">Network Administration</div>
+              <div class="service_text">IT Infrastructure</div>
+            </div>
+
+            <div class="service_box">
+              <img src="/assets/icon/ai.png" alt="" />
+              <div class="service_title">AI Integration</div>
+              <div class="service_text">Automation, LLMs</div>
+            </div>
+
+            <div class="service_box">
+              <img src="/assets/icon/data.png" alt="" />
+              <div class="service_title">Data Analysis</div>
+              <div class="service_text">SPSS, SmartPLS</div>
+            </div>
+
+            <div class="service_box">
+              <img src="/assets/icon/security.png" alt="" />
+              <div class="service_title">Cyber Security</div>
+              <div class="service_text">Network Security</div>
+            </div>
+          </div>
         </div>
 
-        <!--  O'ng tarafdagi panel ===== -->
+        <!-- ong tarafdan tikka  -->
         <div class="right_frame">
 
-            <!-- right_1: tepadagi oy ikonkasi -->
-            <div class="right_1">
-                <img src="/assets/menu_icon/moon.png" alt="moon" />
-            </div>
+          
+          <div class="moon_frame">
+            <img src="/assets/menu_icon/moon.png" alt="moon" />
+          </div>
 
-            <!-- right_2: menyu ikonkalari (doira ichida) -->
-            <div class="right_2">
-                <div class="right_2-home"><img src="/assets/menu_icon/home.png" alt="home" /></div>
-                <div class="right_2-icon"><img src="/assets/menu_icon/portfolio.png" alt="portfolio" /></div>
-                <div class="right_2-icon"><img src="/assets/menu_icon/education.png" alt="education" /></div>
-                <div class="right_2-icon"><img src="/assets/menu_icon/experience.png" alt="experience" /></div>
-                <div class="right_2-icon"><img src="/assets/menu_icon/blog.png" alt="blog" /></div>
-                <div class="right_2-icon"><img src="/assets/menu_icon/contact.png" alt="contact" /></div>
-            </div>
+          
+          <div class="menu_frame">
+            <div class="menu_home"><img src="/assets/menu_icon/home.png" alt="home" /></div>
+            <div class="menu_icon"><img src="/assets/menu_icon/portfolio.png" alt="portfolio" /></div>
+            <div class="menu_icon"><img src="/assets/menu_icon/education.png" alt="education" /></div>
+            <div class="menu_icon"><img src="/assets/menu_icon/experience.png" alt="experience" /></div>
+            <div class="menu_icon"><img src="/assets/menu_icon/blog.png" alt="blog" /></div>
+            <div class="menu_icon"><img src="/assets/menu_icon/contact.png" alt="contact" /></div>
+          </div>
         </div>
 
       </div>
     </div>
-
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    <!-- sichqonchali anitmasiya githubdan shundoq olindi tekinga -->
+    <script src="/cursor-swarm.js"></script>
+    <script>
+      new CursorSwarm({
+        cursors: 4,                
+        palette: 'ink',             
+        startPosition: 'corners',   
+        deconstruct: false,         
+        exitAfterBuild: 'home'      
+      }).init();
+    </script>
   </body>
 </html>
