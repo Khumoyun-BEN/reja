@@ -1,5 +1,38 @@
 console.log('train.js ishlayapti');
 
+/* TASK A :
+Harf sifatida kiritilgan birinchi parametr, 
+kiritilgan ikkinchi parametr tarkibida nechta ekanligini qaytaruvchi
+Funktsiya tuzing */
+
+// Yechim
+
+function countLetters(harf, soz) {
+
+let count = 0;
+  for (let a = 0 ; a < soz.length; a ++) {
+    if (soz[a] === harf) {
+       count ++; 
+    }
+    }
+    return count;
+}
+
+    const qidiriluvchiHarf = "l";
+    const berilganSoz = "assalomu aleykum axli olam";
+
+    const result = countLetters( qidiriluvchiHarf, berilganSoz);
+
+    console.log(`Berilgan so'z(lar): ${berilganSoz}`);
+    console.log(`Qidiriluvchi harf : ${qidiriluvchiHarf}`);
+    console.log(`Natija: ${qidiriluvchiHarf} harfi, ${result} marta ishlatilgan`);
+    
+ // console.log(countLetters('l', 'assalomu aleykum axli olam'));
+
+
+//   ========= callback - then().catch() / asyncronous + promise - await ishlatildi =======
+
+/*
 console.log('Ustoz piru komilning maslahatlari:');
 
 const list = [
@@ -11,7 +44,7 @@ const list = [
   "hayotdan zavqlaning va yaqinlaringiz bilan vaqt o'tkazing", // 60
 ];
 
-
+*/
 //.           CALLBACK Funksiyasi bilan ishlash
 /* 
 
@@ -48,6 +81,7 @@ maslahatBering(yosh, (err, data)=> {
 
 //.       Asyncronus funkssiyasi bilan ishlash Promis bilan ishlash setInterval bilan
 
+/*
 async function maslahatBering(a) {
   if (typeof a !== "number") throw new Error ("Xato: argument raqam bo'lishi kerak");
   else if (a <= 20) return list[0];
@@ -66,8 +100,8 @@ async function maslahatBering(a) {
      
     
 } 
-
-console.log('1-jarayon');
+*/
+// console.log('1-jarayon');
 
 //      then().catch() bilan ishlash
 /*
@@ -82,7 +116,7 @@ maslahatBering(yosh).then(data => {      // avval syncronous ishlaydi keyin asyn
 
 
 //     async/await bilan ishlash
-
+/*
 async function run() {
     let javob = await maslahatBering(15);
     console.log(javob);
@@ -96,5 +130,5 @@ async function run() {
 
 }
 run();
-
-console.log('2-jarayon');
+*/
+// console.log('2-jarayon');
