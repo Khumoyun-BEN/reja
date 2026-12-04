@@ -10,16 +10,17 @@ Funktsiya tuzing */
 function countLetters(harf, soz) {
 
 let count = 0;
-  for (let a = 0 ; a < soz.length; a ++) {
+  for (let a = 0 ; a <= soz.length; a ++) {
     if (soz[a] === harf) {
        count ++; 
     }
     }
     return count;
 }
-
-    const qidiriluvchiHarf = "l";
-    const berilganSoz = "assalomu aleykum axli olam";
+    
+        
+    const qidiriluvchiHarf = "j";
+    const berilganSoz = "jasurjonj";
 
     const result = countLetters( qidiriluvchiHarf, berilganSoz);
 
