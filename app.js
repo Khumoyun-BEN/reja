@@ -31,13 +31,32 @@ app.set("view engine", "ejs");  // folderni hamda view engine ejs ekanini korsat
 //4 routerlarga moljallangan kodlar yoziladi
 
 app.post("/create-item", (req, res) => {
-    console.log(req.body);    // request qayerdan kelayotganini korsatadi (body hozirda)
-    res.json({test: "Test success"}); 
-
+  console.log(" user entered /create-item ");
+  const new_reja = req.body.reja;
+  db.collection("plans").insertOne({ reja: new_reja }, (err, data) => { // plans collectionga yangi reja qo'shish
+    if (err) {
+      console.log(err);
+      res.end("something went wrong");
+    } else {
+      res.end("successfully added");
+    }
+  });
 });
 
-app.get("/", (req, res) => {
-    res.render("reja");
+app.get("/", function (req, res) {
+
+    console.log("user entered / ");
+    db.collection("plans")
+    .find()
+    .toArray((err, data) => {
+      if (err) {
+        console.log(err);
+        res.end("s omething went wrong");
+      } else {
+        console.log(data);
+        res.render("reja", {items : data});
+      }
+    });
 });
 
 app.get("/author", (req, res) => {
