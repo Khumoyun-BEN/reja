@@ -1,4 +1,123 @@
 console.log('train.js ishlayapti');
+
+/* Task C
+
+Shunday class tuzing nomi Shop, 
+va uni constructoriga 3 hil mahsulot pass bolsin, 
+hamda classning 3ta methodi bolsin, 
+biri qoldiq, 
+biri sotish 
+va biri qabul. 
+Har bir method ishga tushgan vaqt ham log qilinsin.
+
+
+MASALAN: 
+const shop = new Shop(4, 5, 2); 
+shop.qoldiq() 
+return hozir 20:40da 4ta non,
+ 5ta lagmon va 2ta cola mavjud! 
+
+ shop.sotish('non', 3) & shop.qabul('cola', 4) & shop.qoldiq()
+  return hozir 20:50da 1ta non, 5ta lagmon va 6ta cola mavjud!
+
+*/
+
+
+// Yechim
+const moment = require("moment");   // kutubxona
+
+class Shop {
+
+    constructor(non, lagmon, cola) {
+        this.non = non;
+        this.lagmon = lagmon;
+        this.cola = cola;
+    }
+
+    qoldiq() {
+        const curTime = moment().format("HH:mm");
+        console.log(`Hozirgi vaqt ${curTime}`);
+        console.log(`Dokon omborida:`);
+        console.log(`${this.non} ta non,`);
+        console.log(`${this.lagmon} porsiya lagmon,`);
+        console.log(`${this.cola} ta cola mavjud.`);
+        return "Qoldiq tekshirildi";
+    }
+
+    sotish(maxsulot, soni) {
+        const curTime = moment().format("HH:mm");
+        console.log(`Hozirgi vaqt ${curTime}`);
+
+        if (this[maxsulot] < soni) {               // checking, omborni
+            console.log(`Yetarli ${maxsulot} yo'q`);
+            return;
+        }
+
+        if (maxsulot === "non") {
+            this.non = this.non - soni;
+        } else if (maxsulot === "lagmon") {
+            this.lagmon = this.lagmon - soni;
+        } else if (maxsulot === "cola") {
+            this.cola = this.cola - soni;
+        } else {
+            console.log("Afsuski bu bizning dokon maxsuloti emas");
+            return;
+        }
+
+        console.log(`Hozir ${curTime} da, ${soni} ta ${maxsulot} sotildi`);
+    }
+
+    qabul(maxsulot, soni) {
+        const curTime = moment().format("HH:mm");
+        console.log(`Hozirgi vaqt ${curTime}`);
+
+        if (maxsulot === "non") {
+            this.non = this.non + soni;
+        } else if (maxsulot === "lagmon") {
+            this.lagmon = this.lagmon + soni;
+        } else if (maxsulot === "cola") {
+            this.cola = this.cola + soni;
+        } else {
+            console.log("Afsuski bu bizning dokon maxsuloti emas");
+            return;
+        }
+
+        console.log(`Hozir ${curTime} da, ${soni} ta ${maxsulot} qabul qilindi`);
+    }
+}
+
+const shop = new Shop(50, 40, 100);
+
+shop.qoldiq();
+console.log("===================");
+
+shop.qabul("non", 10);
+shop.sotish("lagmon", 5);
+console.log("===================");
+
+shop.sotish("cola", 40);
+shop.qabul("non", 50);
+console.log("===================");
+
+shop.sotish("non", 111);     // yetarli non yuq deb pastda yana 110 ni chiqarishi kerak
+console.log("===================");
+
+shop.qoldiq();
+console.log("===================");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*
 TASK B: 
 
@@ -12,7 +131,7 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
 // Yechim
 
 // TASK B: string ichidagi raqamlar sonini qaytaruvchi funksiya
-
+/*
 function countDigits(str) {
   let count = 0;                             
   for (let a = 0; a < str.length; a++) {      
@@ -30,7 +149,7 @@ const natija = countDigits(berilganString);
 console.log(`Berilgan string: ${berilganString}`);
 console.log(`Natija: ${natija} ta raqam bor`);
 
-
+*/
 
 /* TASK A :
 Harf sifatida kiritilgan birinchi parametr, 
