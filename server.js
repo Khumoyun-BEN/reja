@@ -35,7 +35,7 @@ app.post("/create-item", (req, res) => {
 });
 
 app.get("/", (req, res) => {
-    res.render("harid");
+    res.render("reja");
 });
 
 app.get("/author", (req, res) => {
@@ -47,5 +47,5 @@ const server = http.createServer(app);  //express qigan appni http serverga ulab
 let PORT = 3000;
 
 server.listen(PORT, () => {
-    console.log(`Sever muvaffaqiyatli ishlayapti, Port raqami: ${PORT}`);
+    console.log(`Sever muvaffaqiyatli ishlayapti, Port raqami: ${PORT}`, `http://localhost:${PORT}`);
 });
