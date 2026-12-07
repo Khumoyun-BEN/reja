@@ -1,4 +1,36 @@
 console.log('train.js ishlayapti');
+/*
+TASK B: 
+
+Shunday function tuzing, 
+u 1ta string parametrga ega bolsin, 
+hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
+
+MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
+*/
+
+// Yechim
+
+// TASK B: string ichidagi raqamlar sonini qaytaruvchi funksiya
+
+function countDigits(str) {
+  let count = 0;                             
+  for (let a = 0; a < str.length; a++) {      
+    if (str[a] >= "0" && str[a] <= "9") {     // chunki 11 bu 2 ta 1. 99 esa 2 ta 9. demak 1-9 oraliqda if
+      count++;                                
+    }
+  }
+  return count === 0 ? "Raqam yuq kiritilgan matnda" : count;  //  trener qoshildi                          
+}
+
+const berilganString = "dsds34342sds"; // Ismoil aka matnni shu yerga tering
+
+const natija = countDigits(berilganString);
+
+console.log(`Berilgan string: ${berilganString}`);
+console.log(`Natija: ${natija} ta raqam bor`);
+
+
 
 /* TASK A :
 Harf sifatida kiritilgan birinchi parametr, 
@@ -6,7 +38,7 @@ kiritilgan ikkinchi parametr tarkibida nechta ekanligini qaytaruvchi
 Funktsiya tuzing */
 
 // Yechim
-
+/*
 function countLetters(harf, soz) {
 
 let count = 0;
@@ -32,6 +64,7 @@ let count = 0;
 
 
 //   ========= callback - then().catch() / asyncronous + promise - await ishlatildi =======
+*/
 
 /*
 console.log('Ustoz piru komilning maslahatlari:');
