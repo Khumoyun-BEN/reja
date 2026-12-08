@@ -36,11 +36,13 @@ class Shop {
 
     qoldiq() {
         const curTime = moment().format("HH:mm");
+
         console.log(`Hozirgi vaqt ${curTime}`);
         console.log(`Dokon omborida:`);
         console.log(`${this.non} ta non,`);
         console.log(`${this.lagmon} porsiya lagmon,`);
         console.log(`${this.cola} ta cola mavjud.`);
+        
         return "Qoldiq tekshirildi";
     }
 
@@ -67,6 +69,8 @@ class Shop {
         console.log(`Hozir ${curTime} da, ${soni} ta ${maxsulot} sotildi`);
     }
 
+
+    
     qabul(maxsulot, soni) {
         const curTime = moment().format("HH:mm");
         console.log(`Hozirgi vaqt ${curTime}`);
