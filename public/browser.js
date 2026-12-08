@@ -35,3 +35,19 @@ document.getElementById("create-form").addEventListener("submit", function(e){
      }); 
 
 });
+
+ // delete uchun
+document.addEventListener("click", function (e) {
+  if (e.target.classList.contains("delete-me")) {
+    if (confirm("Aniq o'chirmoqchimisiz?")) {
+      axios
+        .post("/delete-item", { id: e.target.getAttribute("data-id") })
+        .then((response) => {
+          e.target.parentElement.parentElement.remove();
+        })
+        .catch((err) => {
+          console.log("qaytadan urinib ko'ring");
+        });
+    }
+  }
+});

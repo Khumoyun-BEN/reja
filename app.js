@@ -17,6 +17,7 @@ let user;
 //MongoDBga ulanish uchun kodlar yozdim
 
 const db = require("./server").db();  // server.js faylini import qilamiz
+const mongodb = require("mongodb");
 
 app.use(express.static("public"));
 app.use(express.json());                 //kirib kelaiotgan json formatdagi datani object qilib beradi
@@ -39,6 +40,14 @@ app.post("/create-item", (req, res) => {
     res.json(data.ops[0]);
   });
 });
+// delete button uchun
+app.post("/delete-item", (req, res) => {
+  const id = req.body.id;
+  db.collection("plans").deleteOne({ _id: new mongodb.ObjectID(id) }, (err, data) => {
+    res.json({ state: "success" });
+  });
+});
+
 
 app.get("/", function (req, res) {
 
