@@ -1,5 +1,45 @@
 console.log('train.js ishlayapti');
 
+/*
+TASK D : 
+  
+Shunday function tuzing, 
+u 2ta string parametr ega bolsin, 
+hamda agar har ikkala string bir hil harflardan iborat bolsa 
+true aks holda false qaytarsin
+
+MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
+
+
+    kotni bir joyga qoyib oylansek 
+
+    split / sort va join qilib massivga aylantirib ishlaymiz demak
+        1- bolaklarga bolishimiz kerak harf boyicha (" ")
+        2- qayta tartiblash kerak balki alifbodir yoki raqam
+        3-keyin butun sozga aylantirish kerak
+*/
+
+ function checkContent(a, b) {
+
+    const word1 = a.replaceAll(" ", "").toLowerCase().split("");   // 1 + spacelarni replace + kichik harfga ogirish
+    const word2 = b.replaceAll(" ", "").toLowerCase().split("");
+
+    word1.sort();   // 2
+    word2.sort();
+
+    let natija1 = word1.join("");
+    let natija2 = word2.join("");   // 3
+
+    if(natija1 !== natija2) {
+        return false;
+    } else {
+        return true;
+    }
+ }
+    a = " asal Ari javlon";
+    b = " laas air JaVlo n";
+    console.log(checkContent(a,b));
+
 /* Task C
 
 Shunday class tuzing nomi Shop, 
@@ -22,7 +62,7 @@ return hozir 20:40da 4ta non,
 
 */
 
-
+/*
 // Yechim
 const moment = require("moment");   // kutubxona
 
@@ -111,7 +151,7 @@ console.log("===================");
 
 
 
-
+*/
 
 
 
