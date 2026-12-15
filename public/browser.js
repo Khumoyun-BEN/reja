@@ -26,6 +26,8 @@ document.getElementById("create-form").addEventListener("submit", function(e){
         document.getElementById("item-list")
         .insertAdjacentHTML("beforeend", itemTemplate(response.data))
 
+        crazyAdd(response.data.reja);   // crazy.js: reja qo'shilganda katta animatsiya
+
         createField.value = "";
         createField.focus();
     })
@@ -43,7 +45,9 @@ document.getElementById("create-form").addEventListener("submit", function(e){
       axios
         .post("/delete-item", { id: e.target.getAttribute("data-id") })
         .then((response) => {
-          e.target.parentElement.parentElement.remove();
+          // e.target.parentElement.parentElement.remove();   // shu kod o'chirildi: <li> ni darrov ekrandan olib tashlardi
+          let li = e.target.parentElement.parentElement;
+          crazyDelete(li).then(() => li.remove());             // crazy.js: avval qora tuynukcha - animatsiyasi, keyin <li> o'chadi
         })
         .catch((err) => {
           console.log("qaytadan urinib ko'ring");
@@ -83,7 +87,8 @@ if (e.target.classList.contains("edit-me")) {
 document.getElementById("clean-all").addEventListener("click", function () {
   axios.post("/delete-all", { delete_all: true })
   .then((respose) => {
-    alert(respose.data.state);
-    document.location.reload();
+    // alert(respose.data.state);       // serverdan kelgan xabarni oynada ko'rsatardi
+    // document.location.reload();      //  sahifani darrov yangilardi
+    crazyNuke().then(() => document.location.reload());   // avval adro portlashi, keyin sahifa yangilanadi
   });
 });
